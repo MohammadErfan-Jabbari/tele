@@ -42,4 +42,6 @@ Development runs on the factory (`factory@factory`), enabled in `.claude/setting
 - Start every bug fix or feature with failing-first Go tests.
 - Stage changes by explicit path; never run `git add -A` or `git commit -a`.
 - Open a ready-for-review pull request against `MohammadErfan-Jabbari/tele:main` and verify it before merging; never push directly to `main`.
+- **Merging to `main` deploys to production.** Even a docs-only merge triggers an automatic rebuild and restart of `tele`, usually within 20 minutes. Get deployment approval before merging.
+- File issues and open pull requests in this fork, not upstream.
 - Keep `oikos` docs and replies following `unslop` and `technical-writing`.
